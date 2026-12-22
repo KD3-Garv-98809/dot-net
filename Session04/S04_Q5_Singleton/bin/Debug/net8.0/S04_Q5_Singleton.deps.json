@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "S04_Q5_Singleton/1.0.0": {
+        "runtime": {
+          "S04_Q5_Singleton.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "S04_Q5_Singleton/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DotNetSelfStudy\\DotNetSelfStudy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{34641321-C0A0-4BBC-A3C0-9258666EAB77}|Session02\\S02_Q2_ILInstructions\\S02_Q2_ILInstructions.csproj|d:\\dotnetselfstudy\\dotnetselfstudy\\session02\\s02_q2_ilinstructions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34641321-C0A0-4BBC-A3C0-9258666EAB77}|Session02\\S02_Q2_ILInstructions\\S02_Q2_ILInstructions.csproj|solutionrelative:session02\\s02_q2_ilinstructions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34641321-C0A0-4BBC-A3C0-9258666EAB77}|Session02\\S02_Q2_ILInstructions\\S02_Q2_ILInstructions.csproj|d:\\dotnetselfstudy\\dotnetselfstudy\\session02\\s02_q2_ilinstructions\\il_instructions.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{34641321-C0A0-4BBC-A3C0-9258666EAB77}|Session02\\S02_Q2_ILInstructions\\S02_Q2_ILInstructions.csproj|solutionrelative:session02\\s02_q2_ilinstructions\\il_instructions.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DotNetSelfStudy\\DotNetSelfStudy\\Session02\\S02_Q2_ILInstructions\\Program.cs",
+              "RelativeDocumentMoniker": "Session02\\S02_Q2_ILInstructions\\Program.cs",
+              "ToolTip": "D:\\DotNetSelfStudy\\DotNetSelfStudy\\Session02\\S02_Q2_ILInstructions\\Program.cs",
+              "RelativeToolTip": "Session02\\S02_Q2_ILInstructions\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T12:22:51.792Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IL_Instructions.txt",
+              "DocumentMoniker": "D:\\DotNetSelfStudy\\DotNetSelfStudy\\Session02\\S02_Q2_ILInstructions\\IL_Instructions.txt",
+              "RelativeDocumentMoniker": "Session02\\S02_Q2_ILInstructions\\IL_Instructions.txt",
+              "ToolTip": "D:\\DotNetSelfStudy\\DotNetSelfStudy\\Session02\\S02_Q2_ILInstructions\\IL_Instructions.txt",
+              "RelativeToolTip": "Session02\\S02_Q2_ILInstructions\\IL_Instructions.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-12-21T12:22:18.808Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

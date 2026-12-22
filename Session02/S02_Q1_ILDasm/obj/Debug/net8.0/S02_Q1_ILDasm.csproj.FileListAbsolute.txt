@@ -1,0 +1,16 @@
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\bin\Debug\net8.0\S02_Q1_ILDasm.exe
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\bin\Debug\net8.0\S02_Q1_ILDasm.deps.json
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\bin\Debug\net8.0\S02_Q1_ILDasm.runtimeconfig.json
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\bin\Debug\net8.0\S02_Q1_ILDasm.runtimeconfig.dev.json
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\bin\Debug\net8.0\S02_Q1_ILDasm.dll
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\bin\Debug\net8.0\S02_Q1_ILDasm.pdb
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\obj\Debug\net8.0\S02_Q1_ILDasm.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\obj\Debug\net8.0\S02_Q1_ILDasm.AssemblyInfoInputs.cache
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\obj\Debug\net8.0\S02_Q1_ILDasm.AssemblyInfo.cs
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\obj\Debug\net8.0\S02_Q1_ILDasm.csproj.CoreCompileInputs.cache
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\obj\Debug\net8.0\S02_Q1_ILDasm.dll
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\obj\Debug\net8.0\refint\S02_Q1_ILDasm.dll
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\obj\Debug\net8.0\S02_Q1_ILDasm.pdb
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\obj\Debug\net8.0\S02_Q1_ILDasm.genruntimeconfig.cache
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\obj\Debug\net8.0\ref\S02_Q1_ILDasm.dll
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q1_ILDasm\obj\Debug\net8.0\S02_Q1_I.E03C37FD.Up2Date

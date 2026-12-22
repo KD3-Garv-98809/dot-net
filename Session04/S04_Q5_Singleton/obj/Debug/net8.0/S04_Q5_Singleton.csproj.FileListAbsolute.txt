@@ -1,0 +1,16 @@
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\bin\Debug\net8.0\S04_Q5_Singleton.exe
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\bin\Debug\net8.0\S04_Q5_Singleton.deps.json
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\bin\Debug\net8.0\S04_Q5_Singleton.runtimeconfig.json
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\bin\Debug\net8.0\S04_Q5_Singleton.runtimeconfig.dev.json
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\bin\Debug\net8.0\S04_Q5_Singleton.dll
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\bin\Debug\net8.0\S04_Q5_Singleton.pdb
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\obj\Debug\net8.0\S04_Q5_Singleton.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\obj\Debug\net8.0\S04_Q5_Singleton.AssemblyInfoInputs.cache
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\obj\Debug\net8.0\S04_Q5_Singleton.AssemblyInfo.cs
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\obj\Debug\net8.0\S04_Q5_Singleton.csproj.CoreCompileInputs.cache
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\obj\Debug\net8.0\S04_Q5_Singleton.dll
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\obj\Debug\net8.0\refint\S04_Q5_Singleton.dll
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\obj\Debug\net8.0\S04_Q5_Singleton.pdb
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\obj\Debug\net8.0\S04_Q5_Singleton.genruntimeconfig.cache
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\obj\Debug\net8.0\ref\S04_Q5_Singleton.dll
+D:\DotNetSelfStudy\DotNetSelfStudy\Session04\S04_Q5_Singleton\obj\Debug\net8.0\S04_Q5_S.E7CE63BC.Up2Date

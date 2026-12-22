@@ -1,0 +1,10 @@
+Deploy S13_Q2_FoodApi to IIS (Windows)
+1. Turn on IIS: "Turn Windows features on or off" > Internet Information Services.
+2. Install the ".NET 8 Hosting Bundle" from Microsoft, then run: iisreset
+3. Run publish.bat (in this folder). It publishes to C:\publish\FoodApi
+4. IIS Manager > Sites > Add Website
+     Name: FoodApi,  Path: C:\publish\FoodApi,  Port: 8080
+5. Application Pools > FoodApi > .NET CLR version: "No Managed Code"
+6. Give "IIS AppPool\FoodApi" Modify permission on C:\publish\FoodApi (needed for food.db)
+7. Open http://localhost:8080/swagger
+dotnet publish creates web.config for you.

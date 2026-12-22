@@ -1,0 +1,16 @@
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\bin\Debug\net8.0\S02_Q2_ILInstructions.exe
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\bin\Debug\net8.0\S02_Q2_ILInstructions.deps.json
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\bin\Debug\net8.0\S02_Q2_ILInstructions.runtimeconfig.json
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\bin\Debug\net8.0\S02_Q2_ILInstructions.runtimeconfig.dev.json
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\bin\Debug\net8.0\S02_Q2_ILInstructions.dll
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\bin\Debug\net8.0\S02_Q2_ILInstructions.pdb
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\obj\Debug\net8.0\S02_Q2_ILInstructions.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\obj\Debug\net8.0\S02_Q2_ILInstructions.AssemblyInfoInputs.cache
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\obj\Debug\net8.0\S02_Q2_ILInstructions.AssemblyInfo.cs
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\obj\Debug\net8.0\S02_Q2_ILInstructions.csproj.CoreCompileInputs.cache
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\obj\Debug\net8.0\S02_Q2_ILInstructions.dll
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\obj\Debug\net8.0\refint\S02_Q2_ILInstructions.dll
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\obj\Debug\net8.0\S02_Q2_ILInstructions.pdb
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\obj\Debug\net8.0\S02_Q2_ILInstructions.genruntimeconfig.cache
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\obj\Debug\net8.0\ref\S02_Q2_ILInstructions.dll
+D:\DotNetSelfStudy\DotNetSelfStudy\Session02\S02_Q2_ILInstructions\obj\Debug\net8.0\S02_Q2_I.875706D1.Up2Date
